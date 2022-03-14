@@ -1,5 +1,7 @@
 Features of the Create Task:
 
+The Create task will use selection and iteration to demonstrate various computer science principles in a terminal application.
+
 ```"""
 Introduction to Console Programming
 Writing a function to print a menu
